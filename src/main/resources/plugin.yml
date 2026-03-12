@@ -1,0 +1,4 @@
+name: MaceDebuff
+version: '1.0-SNAPSHOT'
+main: com.kerneldash.maceDebuff.MaceDebuff
+api-version: '1.21'
